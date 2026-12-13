@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "secciones": [
+    {
+      "titulo": "Más clásicos gratis",
+      "libros": [
+        {
+          "id": "fortunata-y-jacinta",
+          "titulo": "Fortunata y Jacinta",
+          "autor": "Benito Pérez Galdós",
+          "resumen": "Dos mujeres y un mismo hombre en el Madrid del siglo XIX: la gran novela de Galdós.",
+          "epub": "https://www.gutenberg.org/cache/epub/17013/pg17013-images.epub"
+        },
+        {
+          "id": "los-pazos-de-ulloa",
+          "titulo": "Los pazos de Ulloa",
+          "autor": "Emilia Pardo Bazán",
+          "resumen": "Un joven sacerdote llega a un pazo gallego donde mandan la rudeza y el caciquismo.",
+          "epub": "https://www.gutenberg.org/cache/epub/18005/pg18005-images.epub"
+        },
+        {
+          "id": "niebla",
+          "titulo": "Niebla",
+          "autor": "Miguel de Unamuno",
+          "resumen": "Augusto Pérez, personaje de ficción, decide visitar a su autor para discutir su destino.",
+          "epub": "https://www.gutenberg.org/cache/epub/49836/pg49836-images.epub"
+        },
+        {
+          "id": "azul",
+          "titulo": "Azul…",
+          "autor": "Rubén Darío",
+          "resumen": "Cuentos y poemas con los que nació el modernismo en lengua española.",
+          "epub": "https://www.gutenberg.org/cache/epub/52894/pg52894-images.epub"
+        },
+        {
+          "id": "fuente-ovejuna",
+          "titulo": "Fuente Ovejuna",
+          "autor": "Lope de Vega",
+          "resumen": "Un pueblo entero se alza contra el comendador y responde con una sola voz: «Fuenteovejuna lo hizo».",
+          "epub": "https://www.gutenberg.org/cache/epub/60198/pg60198-images.epub"
+        },
+        {
+          "id": "en-las-orillas-del-sar",
+          "titulo": "En las orillas del Sar",
+          "autor": "Rosalía de Castro",
+          "resumen": "Poesía íntima y melancólica de la gran voz del Rexurdimento.",
+          "epub": "https://www.gutenberg.org/cache/epub/70984/pg70984-images.epub"
+        },
+        {
+          "id": "sonata-de-otono",
+          "titulo": "Sonata de otoño · Sonata de invierno",
+          "autor": "Ramón del Valle-Inclán",
+          "resumen": "Memorias del Marqués de Bradomín, don Juan «feo, católico y sentimental».",
+          "epub": "https://www.gutenberg.org/cache/epub/46182/pg46182-images.epub"
+        }
+      ]
+    },
+    {
+      "titulo": "Para ti",
+      "libros": [
+        {
+          "id": "sapiens",
+          "titulo": "Sapiens",
+          "autor": "Yuval Noah Harari",
+          "resumen": "Breve historia de la humanidad, de los cazadores recolectores a la era digital."
+        },
+        {
+          "id": "homo-deus",
+          "titulo": "Homo Deus",
+          "autor": "Yuval Noah Harari",
+          "resumen": "Una mirada al futuro: qué haremos con el poder que hemos ganado."
+        },
+        {
+          "id": "pensar-rapido",
+          "titulo": "Pensar rápido, pensar despacio",
+          "autor": "Daniel Kahneman",
+          "resumen": "Los dos sistemas que gobiernan cómo decidimos."
+        },
+        {
+          "id": "hombre-en-busca-de-sentido",
+          "titulo": "El hombre en busca de sentido",
+          "autor": "Viktor Frankl",
+          "resumen": "Testimonio y reflexión sobre vivir con propósito."
+        },
+        {
+          "id": "meditaciones",
+          "titulo": "Meditaciones",
+          "autor": "Marco Aurelio",
+          "resumen": "Notas personales de un emperador estoico."
+        }
+      ]
+    },
+    {
+      "titulo": "Novela para escuchar",
+      "libros": [
+        {
+          "id": "cien-anos",
+          "titulo": "Cien años de soledad",
+          "autor": "Gabriel García Márquez",
+          "resumen": "La saga de los Buendía en Macondo."
+        },
+        {
+          "id": "nombre-de-la-rosa",
+          "titulo": "El nombre de la rosa",
+          "autor": "Umberto Eco",
+          "resumen": "Un misterio en una abadía benedictina del siglo XIV."
+        },
+        {
+          "id": "sombra-del-viento",
+          "titulo": "La sombra del viento",
+          "autor": "Carlos Ruiz Zafón",
+          "resumen": "El Cementerio de los Libros Olvidados, en la Barcelona de posguerra."
+        }
+      ]
+    }
+  ]
+}
