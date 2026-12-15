@@ -1,0 +1,58 @@
+[
+ {
+  "id": "lluvia",
+  "nombre": "Lluvia",
+  "icono": "cloud.rain",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/lluvia.m4a",
+  "mb": 0.33,
+  "licencia": "CC0 · Ylmir · https://opengameart.org/content/rain-loopable"
+ },
+ {
+  "id": "tormenta",
+  "nombre": "Tormenta",
+  "icono": "cloud.bolt.rain",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/tormenta.m4a",
+  "mb": 0.29,
+  "licencia": "CC0 · WuxiaScrub · https://opengameart.org/content/rain-long-thunder"
+ },
+ {
+  "id": "viento",
+  "nombre": "Viento en el parque",
+  "icono": "wind",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/viento.m4a",
+  "mb": 1.2,
+  "licencia": "CC0 · Thimras · https://opengameart.org/content/park-ambiences"
+ },
+ {
+  "id": "rio",
+  "nombre": "Río",
+  "icono": "water.waves",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/rio.m4a",
+  "mb": 1.2,
+  "licencia": "CC0 · Thimras · https://opengameart.org/content/park-ambiences"
+ },
+ {
+  "id": "pajaros",
+  "nombre": "Pájaros en el parque",
+  "icono": "bird",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/pajaros.m4a",
+  "mb": 1.2,
+  "licencia": "CC0 · Thimras · https://opengameart.org/content/park-ambiences"
+ },
+ {
+  "id": "fuego",
+  "nombre": "Chimenea",
+  "icono": "flame",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/fuego.m4a",
+  "mb": 0.22,
+  "licencia": "CC0 · PagDev · https://opengameart.org/content/fireplace-sound-loop"
+ },
+ {
+  "id": "grillos",
+  "nombre": "Grillos de noche",
+  "icono": "moon.stars",
+  "url": "https://gustavod1.github.io/verbo-catalogo/fondos/grillos.m4a",
+  "mb": 0.09,
+  "licencia": "CC0 · Wolfgang_ · https://opengameart.org/content/crickets-ambient-noise-loopable"
+ }
+]
