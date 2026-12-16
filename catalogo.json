@@ -13,7 +13,8 @@
      "generos": [
       "clasicos",
       "novela"
-     ]
+     ],
+     "anio": 1887
     },
     {
      "id": "los-pazos-de-ulloa",
@@ -24,7 +25,8 @@
      "generos": [
       "clasicos",
       "novela"
-     ]
+     ],
+     "anio": 1886
     },
     {
      "id": "niebla",
@@ -35,7 +37,8 @@
      "generos": [
       "clasicos",
       "novela"
-     ]
+     ],
+     "anio": 1914
     },
     {
      "id": "fuente-ovejuna",
@@ -46,7 +49,8 @@
      "generos": [
       "clasicos",
       "historica"
-     ]
+     ],
+     "anio": 1619
     },
     {
      "id": "en-las-orillas-del-sar",
@@ -56,7 +60,8 @@
      "epub": "https://www.gutenberg.org/cache/epub/70984/pg70984-images.epub",
      "generos": [
       "clasicos"
-     ]
+     ],
+     "anio": 1884
     },
     {
      "id": "sonata-de-otono",
@@ -67,7 +72,8 @@
      "generos": [
       "clasicos",
       "romance"
-     ]
+     ],
+     "anio": 1902
     },
     {
      "id": "cuentos-amor-locura-muerte",
@@ -78,7 +84,8 @@
      "generos": [
       "clasicos",
       "misterio"
-     ]
+     ],
+     "anio": 1917
     },
     {
      "id": "insolacion-y-morrina",
@@ -89,7 +96,8 @@
      "generos": [
       "clasicos",
       "romance"
-     ]
+     ],
+     "anio": 1889
     },
     {
      "id": "el-buscon",
@@ -100,7 +108,8 @@
      "generos": [
       "clasicos",
       "aventura"
-     ]
+     ],
+     "anio": 1626
     },
     {
      "id": "pepita-jimenez",
@@ -111,7 +120,8 @@
      "generos": [
       "clasicos",
       "romance"
-     ]
+     ],
+     "anio": 1874
     },
     {
      "id": "martin-fierro",
@@ -122,7 +132,8 @@
      "generos": [
       "clasicos",
       "aventura"
-     ]
+     ],
+     "anio": 1872
     },
     {
      "id": "tradiciones-peruanas",
@@ -133,7 +144,8 @@
      "generos": [
       "clasicos",
       "historica"
-     ]
+     ],
+     "anio": 1872
     },
     {
      "id": "la-barraca",
@@ -144,7 +156,8 @@
      "generos": [
       "clasicos",
       "novela"
-     ]
+     ],
+     "anio": 1898
     },
     {
      "id": "facundo",
@@ -156,7 +169,8 @@
       "clasicos",
       "ensayo",
       "historica"
-     ]
+     ],
+     "anio": 1845
     }
    ]
   },
@@ -170,7 +184,8 @@
      "resumen": "Un joven noble hereda un planeta desértico del que depende el futuro de un imperio.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1965
     },
     {
      "id": "fundacion",
@@ -179,7 +194,8 @@
      "resumen": "Un matemático prevé la caída del imperio galáctico y crea un refugio para el saber.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1951
     },
     {
      "id": "neuromante",
@@ -188,7 +204,8 @@
      "resumen": "Un hacker acabado recibe un último encargo en el ciberespacio.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1984
     },
     {
      "id": "1984",
@@ -198,7 +215,8 @@
      "generos": [
       "ciencia-ficcion",
       "novela"
-     ]
+     ],
+     "anio": 1949
     },
     {
      "id": "un-mundo-feliz",
@@ -207,7 +225,8 @@
      "resumen": "Una sociedad estable y satisfecha a cambio de su libertad, y quien no encaja en ella.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1932
     },
     {
      "id": "fahrenheit-451",
@@ -216,7 +235,8 @@
      "resumen": "Un bombero cuyo oficio es quemar libros empieza a dudar.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1953
     },
     {
      "id": "tres-cuerpos",
@@ -225,7 +245,8 @@
      "resumen": "El contacto con otra civilización pone a la humanidad contra las cuerdas.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 2006
     },
     {
      "id": "solaris",
@@ -234,7 +255,8 @@
      "resumen": "Unos científicos estudian un océano pensante que les devuelve sus propios recuerdos.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1961
     },
     {
      "id": "mano-izquierda",
@@ -243,7 +265,8 @@
      "resumen": "Un enviado llega a un mundo helado cuyos habitantes no tienen sexo fijo.",
      "generos": [
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1969
     },
     {
      "id": "senor-anillos",
@@ -253,7 +276,8 @@
      "generos": [
       "fantasia",
       "aventura"
-     ]
+     ],
+     "anio": 1954
     },
     {
      "id": "hobbit",
@@ -263,7 +287,8 @@
      "generos": [
       "fantasia",
       "aventura"
-     ]
+     ],
+     "anio": 1937
     },
     {
      "id": "juego-de-tronos",
@@ -272,7 +297,8 @@
      "resumen": "Casas rivales se disputan el trono mientras una amenaza crece al norte.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 1996
     },
     {
      "id": "nombre-del-viento",
@@ -281,7 +307,8 @@
      "resumen": "Un posadero cuenta cómo pasó de huérfano a leyenda.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 2007
     },
     {
      "id": "imperio-final",
@@ -290,7 +317,8 @@
      "resumen": "Una joven ladrona descubre su poder en un imperio gobernado por un dios inmortal.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 2006
     },
     {
      "id": "piedra-filosofal",
@@ -299,7 +327,8 @@
      "resumen": "Un niño descubre que es mago el día que cumple once años.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 1997
     },
     {
      "id": "narnia",
@@ -308,7 +337,8 @@
      "resumen": "Cuatro hermanos cruzan un armario y llegan a un mundo de animales que hablan.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 1950
     },
     {
      "id": "terramar",
@@ -317,7 +347,8 @@
      "resumen": "Un joven aprende magia en un archipiélago y debe enfrentarse a su propia sombra.",
      "generos": [
       "fantasia"
-     ]
+     ],
+     "anio": 1968
     },
     {
      "id": "conde-de-montecristo",
@@ -327,7 +358,8 @@
      "generos": [
       "aventura",
       "historica"
-     ]
+     ],
+     "anio": 1844
     },
     {
      "id": "isla-del-tesoro",
@@ -336,7 +368,8 @@
      "resumen": "Un grumete se une a una expedición en busca del tesoro de un pirata.",
      "generos": [
       "aventura"
-     ]
+     ],
+     "anio": 1883
     },
     {
      "id": "tres-mosqueteros",
@@ -346,7 +379,8 @@
      "generos": [
       "aventura",
       "historica"
-     ]
+     ],
+     "anio": 1844
     },
     {
      "id": "moby-dick",
@@ -355,26 +389,8 @@
      "resumen": "Un capitán persigue con obsesión a una ballena blanca.",
      "generos": [
       "aventura"
-     ]
-    },
-    {
-     "id": "shogun",
-     "titulo": "Shogun",
-     "autor": "James Clavell",
-     "resumen": "Un navegante inglés naufraga en el Japón feudal.",
-     "generos": [
-      "aventura",
-      "historica"
-     ]
-    },
-    {
-     "id": "minas-del-rey-salomon",
-     "titulo": "Las minas del rey Salomón",
-     "autor": "H. Rider Haggard",
-     "resumen": "Una expedición cruza África en busca de unas minas legendarias.",
-     "generos": [
-      "aventura"
-     ]
+     ],
+     "anio": 1851
     },
     {
      "id": "parque-jurasico",
@@ -384,7 +400,8 @@
      "generos": [
       "aventura",
       "ciencia-ficcion"
-     ]
+     ],
+     "anio": 1990
     },
     {
      "id": "el-alquimista",
@@ -394,7 +411,8 @@
      "generos": [
       "aventura",
       "novela"
-     ]
+     ],
+     "anio": 1988
     },
     {
      "id": "nombre-de-la-rosa",
@@ -404,7 +422,8 @@
      "generos": [
       "misterio",
       "historica"
-     ]
+     ],
+     "anio": 1980
     },
     {
      "id": "diez-negritos",
@@ -413,7 +432,8 @@
      "resumen": "Diez invitados aislados en una isla van muriendo uno a uno.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 1939
     },
     {
      "id": "orient-express",
@@ -422,7 +442,8 @@
      "resumen": "Un crimen en un tren detenido por la nieve.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 1934
     },
     {
      "id": "silencio-corderos",
@@ -431,7 +452,8 @@
      "resumen": "Una joven agente pide ayuda a un asesino encarcelado para atrapar a otro.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 1988
     },
     {
      "id": "hombres-que-no-amaban",
@@ -440,7 +462,8 @@
      "resumen": "Un periodista y una hacker investigan una desaparición de hace cuarenta años.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 2005
     },
     {
      "id": "perro-baskerville",
@@ -449,7 +472,8 @@
      "resumen": "Sherlock Holmes investiga la leyenda de un perro espectral.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 1902
     },
     {
      "id": "rebeca",
@@ -459,7 +483,8 @@
      "generos": [
       "misterio",
       "romance"
-     ]
+     ],
+     "anio": 1938
     },
     {
      "id": "codigo-da-vinci",
@@ -468,7 +493,8 @@
      "resumen": "Un asesinato en el Louvre abre la pista de un secreto milenario.",
      "generos": [
       "misterio"
-     ]
+     ],
+     "anio": 2003
     },
     {
      "id": "orgullo-y-prejuicio",
@@ -478,25 +504,8 @@
      "generos": [
       "romance",
       "novela"
-     ]
-    },
-    {
-     "id": "jane-eyre",
-     "titulo": "Jane Eyre",
-     "autor": "Charlotte Brontë",
-     "resumen": "Una institutriz se enamora de su patrón, que guarda un secreto.",
-     "generos": [
-      "romance"
-     ]
-    },
-    {
-     "id": "cumbres-borrascosas",
-     "titulo": "Cumbres borrascosas",
-     "autor": "Emily Brontë",
-     "resumen": "Una pasión destructiva entre dos jóvenes en los páramos de Yorkshire.",
-     "generos": [
-      "romance"
-     ]
+     ],
+     "anio": 1813
     },
     {
      "id": "amor-en-los-tiempos-del-colera",
@@ -506,7 +515,8 @@
      "generos": [
       "romance",
       "novela"
-     ]
+     ],
+     "anio": 1985
     },
     {
      "id": "como-agua-para-chocolate",
@@ -516,7 +526,8 @@
      "generos": [
       "romance",
       "novela"
-     ]
+     ],
+     "anio": 1989
     },
     {
      "id": "puentes-de-madison",
@@ -525,7 +536,8 @@
      "resumen": "Cuatro días de amor entre un fotógrafo y una ama de casa.",
      "generos": [
       "romance"
-     ]
+     ],
+     "anio": 1992
     },
     {
      "id": "bajo-la-misma-estrella",
@@ -534,7 +546,8 @@
      "resumen": "Dos adolescentes con cáncer se enamoran.",
      "generos": [
       "romance"
-     ]
+     ],
+     "anio": 2012
     },
     {
      "id": "outlander",
@@ -544,7 +557,8 @@
      "generos": [
       "romance",
       "historica"
-     ]
+     ],
+     "anio": 1991
     },
     {
      "id": "pilares-de-la-tierra",
@@ -553,7 +567,8 @@
      "resumen": "La construcción de una catedral en la Inglaterra del siglo XII.",
      "generos": [
       "historica"
-     ]
+     ],
+     "anio": 1989
     },
     {
      "id": "catedral-del-mar",
@@ -562,7 +577,8 @@
      "resumen": "Un siervo llega a la Barcelona medieval y ayuda a levantar Santa María del Mar.",
      "generos": [
       "historica"
-     ]
+     ],
+     "anio": 2006
     },
     {
      "id": "yo-claudio",
@@ -571,7 +587,8 @@
      "resumen": "Las memorias del emperador Claudio, contadas por él mismo.",
      "generos": [
       "historica"
-     ]
+     ],
+     "anio": 1934
     },
     {
      "id": "memorias-de-adriano",
@@ -580,7 +597,8 @@
      "resumen": "Un emperador romano repasa su vida en una carta final.",
      "generos": [
       "historica"
-     ]
+     ],
+     "anio": 1951
     },
     {
      "id": "tiempo-entre-costuras",
@@ -590,25 +608,8 @@
      "generos": [
       "historica",
       "novela"
-     ]
-    },
-    {
-     "id": "wolf-hall",
-     "titulo": "Wolf Hall",
-     "autor": "Hilary Mantel",
-     "resumen": "El ascenso de Thomas Cromwell en la corte de Enrique VIII.",
-     "generos": [
-      "historica"
-     ]
-    },
-    {
-     "id": "sinuhe-el-egipcio",
-     "titulo": "Sinuhé, el egipcio",
-     "autor": "Mika Waltari",
-     "resumen": "Un médico egipcio cuenta su vida en tiempos del faraón Akenatón.",
-     "generos": [
-      "historica"
-     ]
+     ],
+     "anio": 2009
     },
     {
      "id": "el-medico",
@@ -618,7 +619,8 @@
      "generos": [
       "historica",
       "aventura"
-     ]
+     ],
+     "anio": 1986
     },
     {
      "id": "cien-anos-de-soledad",
@@ -627,7 +629,8 @@
      "resumen": "La saga de los Buendía en Macondo.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 1967
     },
     {
      "id": "sombra-del-viento",
@@ -637,7 +640,8 @@
      "generos": [
       "novela",
       "misterio"
-     ]
+     ],
+     "anio": 2001
     },
     {
      "id": "casa-de-los-espiritus",
@@ -646,7 +650,8 @@
      "resumen": "Tres generaciones de mujeres de una familia chilena entre lo mágico y la historia.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 1982
     },
     {
      "id": "guardian-entre-el-centeno",
@@ -655,7 +660,8 @@
      "resumen": "Un adolescente vaga por Nueva York tras ser expulsado del colegio.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 1951
     },
     {
      "id": "la-carretera",
@@ -664,7 +670,8 @@
      "resumen": "Un padre y su hijo cruzan un país arrasado.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 2006
     },
     {
      "id": "patria",
@@ -673,7 +680,8 @@
      "resumen": "Dos familias vascas marcadas por el terrorismo de ETA.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 2016
     },
     {
      "id": "el-extranjero",
@@ -682,7 +690,8 @@
      "resumen": "Un hombre indiferente comete un crimen en Argel.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 1942
     },
     {
      "id": "la-plaza-del-diamante",
@@ -691,7 +700,8 @@
      "resumen": "Una joven barcelonesa vive la República y la guerra.",
      "generos": [
       "novela"
-     ]
+     ],
+     "anio": 1962
     },
     {
      "id": "sapiens",
@@ -700,7 +710,8 @@
      "resumen": "Breve historia de la humanidad, de los cazadores recolectores a la era digital.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 2011
     },
     {
      "id": "homo-deus",
@@ -709,7 +720,8 @@
      "resumen": "Una mirada al futuro: qué haremos con el poder que hemos ganado.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 2015
     },
     {
      "id": "pensar-rapido",
@@ -718,7 +730,8 @@
      "resumen": "Los dos sistemas que gobiernan cómo decidimos.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 2011
     },
     {
      "id": "hombre-en-busca-de-sentido",
@@ -727,7 +740,8 @@
      "resumen": "Testimonio y reflexión sobre vivir con propósito.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 1946
     },
     {
      "id": "breve-historia-del-tiempo",
@@ -736,7 +750,8 @@
      "resumen": "Del big bang a los agujeros negros, contado para quien no es físico.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 1988
     },
     {
      "id": "cosmos",
@@ -745,7 +760,8 @@
      "resumen": "Un viaje por el universo y por la historia de cómo lo hemos entendido.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 1980
     },
     {
      "id": "armas-germenes-y-acero",
@@ -754,7 +770,8 @@
      "resumen": "Por qué unas sociedades dominaron a otras.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 1997
     },
     {
      "id": "gen-egoista",
@@ -763,7 +780,8 @@
      "resumen": "La evolución vista desde los genes.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 1976
     },
     {
      "id": "breve-historia-de-casi-todo",
@@ -772,7 +790,8 @@
      "resumen": "La ciencia explicada con humor, del universo a la vida.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 2003
     },
     {
      "id": "meditaciones",
@@ -781,7 +800,380 @@
      "resumen": "Notas personales de un emperador estoico.",
      "generos": [
       "ensayo"
-     ]
+     ],
+     "anio": 180
+    },
+    {
+     "id": "culpa-mia",
+     "titulo": "Culpa mía",
+     "autor": "Mercedes Ron",
+     "resumen": "Una joven se muda a casa de su padrastro y choca con su hijo, un chico problemático.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2017
+    },
+    {
+     "id": "a-traves-de-mi-ventana",
+     "titulo": "A través de mi ventana",
+     "autor": "Ariana Godoy",
+     "resumen": "Un amor de vecinos que se mira desde la ventana.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2012
+    },
+    {
+     "id": "romper-el-circulo",
+     "titulo": "Romper el círculo",
+     "autor": "Colleen Hoover",
+     "resumen": "Una joven se enamora de un neurocirujano y debe decidir qué relación quiere.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2016
+    },
+    {
+     "id": "verity",
+     "titulo": "Verity",
+     "autor": "Colleen Hoover",
+     "resumen": "Una escritora encuentra el manuscrito inquietante de la autora a la que sustituye.",
+     "generos": [
+      "romance",
+      "misterio"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "hugo-evelyn",
+     "titulo": "Los siete maridos de Evelyn Hugo",
+     "autor": "Taylor Jenkins Reid",
+     "resumen": "Una estrella de Hollywood cuenta a una periodista la verdad de sus siete matrimonios.",
+     "generos": [
+      "romance",
+      "novela"
+     ],
+     "anio": 2017
+    },
+    {
+     "id": "el-trato",
+     "titulo": "El trato",
+     "autor": "Elle Kennedy",
+     "resumen": "Una universitaria y el capitán del equipo de hockey fingen salir juntos.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2015
+    },
+    {
+     "id": "antes-de-diciembre",
+     "titulo": "Antes de diciembre",
+     "autor": "Joana Marcús",
+     "resumen": "Una joven que se muda a Boston se enamora de un chico que oculta su pasado.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2019
+    },
+    {
+     "id": "me-before-you",
+     "titulo": "Antes de ti",
+     "autor": "Jojo Moyes",
+     "resumen": "Una joven acepta un trabajo cuidando a un hombre tetrapléjico y todo cambia.",
+     "generos": [
+      "romance",
+      "novela"
+     ],
+     "anio": 2012
+    },
+    {
+     "id": "proyecto-hail-mary",
+     "titulo": "Proyecto Hail Mary",
+     "autor": "Andy Weir",
+     "resumen": "Un hombre despierta solo en una nave sin recordar cómo salvar la Tierra.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 2021
+    },
+    {
+     "id": "el-marciano",
+     "titulo": "El marciano",
+     "autor": "Andy Weir",
+     "resumen": "Un astronauta queda abandonado en Marte y tiene que sobrevivir.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 2011
+    },
+    {
+     "id": "ready-player-one",
+     "titulo": "Ready Player One",
+     "autor": "Ernest Cline",
+     "resumen": "Un chico busca una pista oculta en un mundo virtual para heredar una fortuna.",
+     "generos": [
+      "ciencia-ficcion",
+      "aventura"
+     ],
+     "anio": 2011
+    },
+    {
+     "id": "juegos-del-hambre",
+     "titulo": "Los juegos del hambre",
+     "autor": "Suzanne Collins",
+     "resumen": "Una joven se ofrece voluntaria en un concurso a muerte televisado.",
+     "generos": [
+      "ciencia-ficcion",
+      "aventura"
+     ],
+     "anio": 2008
+    },
+    {
+     "id": "materia-oscura",
+     "titulo": "Materia oscura",
+     "autor": "Blake Crouch",
+     "resumen": "Un físico es secuestrado y despierta en una versión alternativa de su vida.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 2016
+    },
+    {
+     "id": "klara-y-el-sol",
+     "titulo": "Klara y el sol",
+     "autor": "Kazuo Ishiguro",
+     "resumen": "Una androide cuenta cómo observa a la familia que la ha adoptado.",
+     "generos": [
+      "ciencia-ficcion",
+      "novela"
+     ],
+     "anio": 2021
+    },
+    {
+     "id": "alas-de-sangre",
+     "titulo": "Alas de sangre",
+     "autor": "Rebecca Yarros",
+     "resumen": "Una joven ingresa en la academia de jinetes de dragones donde muchos mueren.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2023
+    },
+    {
+     "id": "corte-rosas-espinas",
+     "titulo": "Una corte de rosas y espinas",
+     "autor": "Sarah J. Maas",
+     "resumen": "Una cazadora acaba cautiva en un reino de hadas.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2015
+    },
+    {
+     "id": "sombra-y-hueso",
+     "titulo": "Sombra y hueso",
+     "autor": "Leigh Bardugo",
+     "resumen": "Una huérfana descubre un poder que puede salvar a su país.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2012
+    },
+    {
+     "id": "eragon",
+     "titulo": "Eragon",
+     "autor": "Christopher Paolini",
+     "resumen": "Un chico encuentra un huevo de dragón y se convierte en jinete.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ],
+     "anio": 2002
+    },
+    {
+     "id": "perdida",
+     "titulo": "Perdida",
+     "autor": "Gillian Flynn",
+     "resumen": "Una mujer desaparece el día de su aniversario y todos sospechan del marido.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2012
+    },
+    {
+     "id": "chica-del-tren",
+     "titulo": "La chica del tren",
+     "autor": "Paula Hawkins",
+     "resumen": "Una mujer que ve cada día la misma casa desde el tren se ve implicada en una desaparición.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2015
+    },
+    {
+     "id": "paciente-silenciosa",
+     "titulo": "La paciente silenciosa",
+     "autor": "Alex Michaelides",
+     "resumen": "Una mujer mata a su marido y no vuelve a hablar; un psicoterapeuta quiere saber por qué.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2019
+    },
+    {
+     "id": "reina-roja",
+     "titulo": "Reina Roja",
+     "autor": "Juan Gómez-Jurado",
+     "resumen": "Una joven con un coeficiente altísimo ayuda a la policía en una serie de crímenes.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "club-crimen-jueves",
+     "titulo": "El club del crimen de los jueves",
+     "autor": "Richard Osman",
+     "resumen": "Cuatro jubilados resuelven casos sin resolver en su residencia.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2020
+    },
+    {
+     "id": "ladrona-de-libros",
+     "titulo": "La ladrona de libros",
+     "autor": "Markus Zusak",
+     "resumen": "En la Alemania nazi, una niña roba libros mientras la Muerte narra su historia.",
+     "generos": [
+      "historica",
+      "novela"
+     ],
+     "anio": 2005
+    },
+    {
+     "id": "tatuador-auschwitz",
+     "titulo": "El tatuador de Auschwitz",
+     "autor": "Heather Morris",
+     "resumen": "Un prisionero marca a sus compañeros y se enamora de una joven.",
+     "generos": [
+      "historica"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "mil-soles-esplendidos",
+     "titulo": "Mil soles espléndidos",
+     "autor": "Khaled Hosseini",
+     "resumen": "Dos mujeres afganas unidas por el sufrimiento y la guerra.",
+     "generos": [
+      "historica",
+      "novela"
+     ],
+     "anio": 2007
+    },
+    {
+     "id": "eleanor-oliphant",
+     "titulo": "Eleanor Oliphant está perfectamente",
+     "autor": "Gail Honeyman",
+     "resumen": "Una mujer solitaria y rutinaria cambia cuando alguien se interesa por ella.",
+     "generos": [
+      "novela"
+     ],
+     "anio": 2017
+    },
+    {
+     "id": "gente-normal",
+     "titulo": "Gente normal",
+     "autor": "Sally Rooney",
+     "resumen": "La relación entre dos jóvenes irlandeses a lo largo de los años.",
+     "generos": [
+      "novela",
+      "romance"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "cuenta-conmigo",
+     "titulo": "Las ocho montañas",
+     "autor": "Paolo Cognetti",
+     "resumen": "Dos amigos, una montaña y los años que pasan.",
+     "generos": [
+      "novela"
+     ],
+     "anio": 2016
+    },
+    {
+     "id": "habitos-atomicos",
+     "titulo": "Hábitos atómicos",
+     "autor": "James Clear",
+     "resumen": "Cómo cambios pequeños llevan a resultados grandes.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "cuatro-acuerdos",
+     "titulo": "Los cuatro acuerdos",
+     "autor": "Miguel Ruiz",
+     "resumen": "Una guía breve de sabiduría tolteca para vivir con libertad.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 1997
+    },
+    {
+     "id": "ikigai",
+     "titulo": "Ikigai",
+     "autor": "Héctor García y Francesc Miralles",
+     "resumen": "Los secretos de los japoneses para una vida larga y feliz.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 2016
+    },
+    {
+     "id": "padre-rico",
+     "titulo": "Padre Rico, Padre Pobre",
+     "autor": "Robert T. Kiyosaki",
+     "resumen": "Lo que los ricos enseñan a sus hijos sobre dinero.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 1997
+    },
+    {
+     "id": "mente-en-el-ahora",
+     "titulo": "El poder del ahora",
+     "autor": "Eckhart Tolle",
+     "resumen": "Una guía para vivir el presente.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 1997
+    },
+    {
+     "id": "21-lecciones",
+     "titulo": "21 lecciones para el siglo XXI",
+     "autor": "Yuval Noah Harari",
+     "resumen": "Los grandes retos del presente: tecnología, trabajo, política y sentido.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "nexus",
+     "titulo": "Nexus",
+     "autor": "Yuval Noah Harari",
+     "resumen": "Cómo las redes de información, de la imprenta a la inteligencia artificial, han moldeado la historia.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 2024
     }
    ]
   }

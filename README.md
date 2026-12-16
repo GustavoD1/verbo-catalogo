@@ -18,6 +18,7 @@ Se publica como página estática gratuita (GitHub Pages) y se edita a mano: cad
 - `epub` presente → libro **gratuito**: la app ofrece «Descargar y añadir».
 - Sin `epub` → **recomendación**: la app ofrece «Buscar en librerías» (usa `enlace` si lo hay; si no, una búsqueda en todostuslibros.com). La app no vende nada.
 - `generos` (opcional): ids de género (`ciencia-ficcion`, `fantasia`, `aventura`, `misterio`, `romance`, `historica`, `novela`, `ensayo`, `clasicos`). La app recomienda según ellos; los ids desconocidos se ignoran. Un género con menos de 4 recomendaciones no se muestra. El filtrado se hace en el iPhone: nada de lo que lees sale de él.
+- `anio` (opcional): año de la primera edición; la app no recomienda un libro anterior al que ya tienes del mismo autor, y en cada género ordena de más nuevo a más antiguo. Los géneros (salvo `clasicos`) solo enseñan libros sin `epub`: los gratuitos antiguos viven en «Gratis para escuchar».
 - `portada` (opcional): URL https de una carátula. Sin ella, la app dibuja una tipográfica.
 - Solo se aceptan URLs `https`. Límites: 20 secciones, 100 libros por sección, JSON < 2 MB.
 
