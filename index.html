@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verbo: audiolibros en castellano con voz propia en tu iPhone</title>
+<meta name="description" content="Verbo lee en voz alta tus libros en castellano con una voz que se genera en tu iPhone, sin conexión, sin cuentas y sin seguimiento.">
+<style>
+  :root { --fondo:#fbfaf7; --texto:#1d1d1f; --suave:#6e6e73; --acento:#2e6be0; --linea:#e6e3dc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:18px/1.6 -apple-system, system-ui, sans-serif; }
+  a { color:var(--acento); }
+  .caja { max-width:62rem; margin:0 auto; padding:0 1.4rem; }
+  header { padding:1.4rem 0; display:flex; justify-content:space-between; align-items:baseline; }
+  .marca { font:700 1.5rem Georgia, "Iowan Old Style", serif; letter-spacing:.01em; text-decoration:none; color:var(--texto); }
+  header nav a { margin-left:1.4rem; color:var(--suave); text-decoration:none; font-size:.95rem; }
+  .portada { display:grid; grid-template-columns:1.1fr .9fr; gap:3rem; align-items:center; padding:3rem 0 4rem; }
+  h1 { font:700 2.8rem/1.12 Georgia, "Iowan Old Style", serif; margin:0 0 1.2rem; }
+  .entra { font-size:1.2rem; color:var(--suave); margin:0 0 1.8rem; }
+  .boton { display:inline-block; background:var(--texto); color:#fff; padding:.85rem 1.6rem; border-radius:999px; text-decoration:none; font-weight:600; }
+  .nota { display:block; margin-top:.9rem; font-size:.9rem; color:var(--suave); }
+  .movil { width:100%; max-width:19rem; margin:0 auto; border:.5rem solid #1d1d1f; border-radius:2.4rem; overflow:hidden; background:#000; box-shadow:0 1.5rem 3rem rgba(0,0,0,.18); }
+  .movil img { display:block; width:100%; height:auto; }
+  section { padding:3.5rem 0; border-top:1px solid var(--linea); }
+  h2 { font:700 1.8rem/1.2 Georgia, "Iowan Old Style", serif; margin:0 0 1.2rem; }
+  .tres { display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; }
+  .tres h3 { margin:0 0 .4rem; font-size:1.05rem; }
+  .tres p { margin:0; color:var(--suave); font-size:1rem; }
+  .galeria { display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; margin-top:2rem; }
+  .galeria figure { margin:0; }
+  .galeria .movil { border-width:.3rem; border-radius:1.6rem; box-shadow:0 .8rem 1.6rem rgba(0,0,0,.14); }
+  figcaption { margin-top:.8rem; font-size:.9rem; color:var(--suave); text-align:center; }
+  .estrecho { max-width:42rem; }
+  footer { padding:2.5rem 0 3rem; border-top:1px solid var(--linea); color:var(--suave); font-size:.9rem; }
+  @media (max-width:46rem) {
+    .portada { grid-template-columns:1fr; gap:2rem; padding-top:1.5rem; }
+    h1 { font-size:2.1rem; } .tres { grid-template-columns:1fr; }
+    .galeria { grid-template-columns:repeat(2,1fr); }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo:#111; --texto:#f5f5f7; --suave:#a1a1a6; --acento:#5e9bff; --linea:#2a2a2c; }
+    .boton { background:#f5f5f7; color:#111; }
+  }
+</style>
+</head>
+<body>
+<div class="caja">
+  <header>
+    <a class="marca" href="./">Verbo</a>
+    <nav><a href="#que-es">Qué es</a><a href="#capturas">Capturas</a><a href="#privacidad">Privacidad</a><a href="#contacto">Contacto</a></nav>
+  </header>
+
+  <div class="portada">
+    <div>
+      <h1>Tus libros, leídos en castellano por una voz que vive en tu iPhone.</h1>
+      <p class="entra">Verbo genera la voz en el propio teléfono. Sin conexión, sin cuentas, sin que tu lectura salga de tu bolsillo.</p>
+      <a class="boton" href="ENLACE_TESTFLIGHT">Probar Verbo en TestFlight</a>
+      <span class="nota">Gratis. Solo iPhone.</span>
+    </div>
+    <div class="movil"><img src="capturas/web/1-reproductor.jpg" alt="Reproductor de Verbo leyendo Don Quijote, con el texto resaltado"></div>
+  </div>
+
+  <section id="que-es">
+    <h2>Qué es Verbo</h2>
+    <div class="tres">
+      <div><h3>Voz propia, en tu iPhone</h3><p>La voz en castellano de España se genera en el dispositivo. Funciona en el metro, en un avión o sin cobertura.</p></div>
+      <div><h3>Tus libros y los de dominio público</h3><p>Importa tus EPUB, PDF o TXT, o descarga clásicos gratuitos de Project Gutenberg: Cervantes, Galdós, Clarín, Bécquer.</p></div>
+      <div><h3>Pensada para escuchar</h3><p>Texto resaltado mientras suena, marcadores, subrayados, temporizador de sueño y diccionario de pronunciación.</p></div>
+    </div>
+  </section>
+
+  <section id="capturas">
+    <h2>Así se ve</h2>
+    <div class="galeria">
+      <figure><div class="movil"><img loading="lazy" src="capturas/web/1-reproductor.jpg" alt="Reproductor"></div><figcaption>Escucha con el texto delante</figcaption></figure>
+      <figure><div class="movil"><img loading="lazy" src="capturas/web/2-biblioteca.jpg" alt="Biblioteca"></div><figcaption>Tu biblioteca</figcaption></figure>
+      <figure><div class="movil"><img loading="lazy" src="capturas/web/3-descubrir.jpg" alt="Descubrir"></div><figcaption>Clásicos gratis y géneros</figcaption></figure>
+      <figure><div class="movil"><img loading="lazy" src="capturas/web/4-ajustes.jpg" alt="Ajustes"></div><figcaption>Voz y ajustes</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="privacidad" class="estrecho">
+    <h2>Privacidad</h2>
+    <p>Verbo no tiene cuentas, publicidad, analítica ni seguimiento. Tus libros, tu posición y tus ajustes se quedan en tu iPhone, y el texto que escuchas nunca sale de él. La app solo se conecta para descargar el catálogo de libros gratuitos y, si lo dejas activado, para sugerirte novedades con Apple Books (se puede desactivar en Ajustes).</p>
+    <p><a href="privacidad.html">Leer la política de privacidad completa</a></p>
+  </section>
+
+  <section id="contacto" class="estrecho">
+    <h2>Contacto</h2>
+    <p>¿Una duda, un fallo o una idea? Abre una incidencia en <a href="https://github.com/GustavoD1/verbo-catalogo/issues">GitHub</a>.</p>
+  </section>
+
+  <footer>Verbo es una app independiente. Los libros descargables son de dominio público (Project Gutenberg). Los enlaces a novedades llevan a Apple Books.</footer>
+</div>
+</body>
+</html>
