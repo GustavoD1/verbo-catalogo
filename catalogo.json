@@ -1,117 +1,789 @@
 {
-  "version": 1,
-  "secciones": [
+ "version": 1,
+ "secciones": [
+  {
+   "titulo": "Gratis para escuchar",
+   "libros": [
     {
-      "titulo": "Más clásicos gratis",
-      "libros": [
-        {
-          "id": "fortunata-y-jacinta",
-          "titulo": "Fortunata y Jacinta",
-          "autor": "Benito Pérez Galdós",
-          "resumen": "Dos mujeres y un mismo hombre en el Madrid del siglo XIX: la gran novela de Galdós.",
-          "epub": "https://www.gutenberg.org/cache/epub/17013/pg17013-images.epub"
-        },
-        {
-          "id": "los-pazos-de-ulloa",
-          "titulo": "Los pazos de Ulloa",
-          "autor": "Emilia Pardo Bazán",
-          "resumen": "Un joven sacerdote llega a un pazo gallego donde mandan la rudeza y el caciquismo.",
-          "epub": "https://www.gutenberg.org/cache/epub/18005/pg18005-images.epub"
-        },
-        {
-          "id": "niebla",
-          "titulo": "Niebla",
-          "autor": "Miguel de Unamuno",
-          "resumen": "Augusto Pérez, personaje de ficción, decide visitar a su autor para discutir su destino.",
-          "epub": "https://www.gutenberg.org/cache/epub/49836/pg49836-images.epub"
-        },
-        {
-          "id": "azul",
-          "titulo": "Azul…",
-          "autor": "Rubén Darío",
-          "resumen": "Cuentos y poemas con los que nació el modernismo en lengua española.",
-          "epub": "https://www.gutenberg.org/cache/epub/52894/pg52894-images.epub"
-        },
-        {
-          "id": "fuente-ovejuna",
-          "titulo": "Fuente Ovejuna",
-          "autor": "Lope de Vega",
-          "resumen": "Un pueblo entero se alza contra el comendador y responde con una sola voz: «Fuenteovejuna lo hizo».",
-          "epub": "https://www.gutenberg.org/cache/epub/60198/pg60198-images.epub"
-        },
-        {
-          "id": "en-las-orillas-del-sar",
-          "titulo": "En las orillas del Sar",
-          "autor": "Rosalía de Castro",
-          "resumen": "Poesía íntima y melancólica de la gran voz del Rexurdimento.",
-          "epub": "https://www.gutenberg.org/cache/epub/70984/pg70984-images.epub"
-        },
-        {
-          "id": "sonata-de-otono",
-          "titulo": "Sonata de otoño · Sonata de invierno",
-          "autor": "Ramón del Valle-Inclán",
-          "resumen": "Memorias del Marqués de Bradomín, don Juan «feo, católico y sentimental».",
-          "epub": "https://www.gutenberg.org/cache/epub/46182/pg46182-images.epub"
-        }
-      ]
+     "id": "fortunata-y-jacinta",
+     "titulo": "Fortunata y Jacinta",
+     "autor": "Benito Pérez Galdós",
+     "resumen": "Dos mujeres de Madrid, la esposa y la amante, y el hombre que las une.",
+     "epub": "https://www.gutenberg.org/cache/epub/17013/pg17013-images.epub",
+     "generos": [
+      "clasicos",
+      "novela"
+     ]
     },
     {
-      "titulo": "Para ti",
-      "libros": [
-        {
-          "id": "sapiens",
-          "titulo": "Sapiens",
-          "autor": "Yuval Noah Harari",
-          "resumen": "Breve historia de la humanidad, de los cazadores recolectores a la era digital."
-        },
-        {
-          "id": "homo-deus",
-          "titulo": "Homo Deus",
-          "autor": "Yuval Noah Harari",
-          "resumen": "Una mirada al futuro: qué haremos con el poder que hemos ganado."
-        },
-        {
-          "id": "pensar-rapido",
-          "titulo": "Pensar rápido, pensar despacio",
-          "autor": "Daniel Kahneman",
-          "resumen": "Los dos sistemas que gobiernan cómo decidimos."
-        },
-        {
-          "id": "hombre-en-busca-de-sentido",
-          "titulo": "El hombre en busca de sentido",
-          "autor": "Viktor Frankl",
-          "resumen": "Testimonio y reflexión sobre vivir con propósito."
-        },
-        {
-          "id": "meditaciones",
-          "titulo": "Meditaciones",
-          "autor": "Marco Aurelio",
-          "resumen": "Notas personales de un emperador estoico."
-        }
-      ]
+     "id": "los-pazos-de-ulloa",
+     "titulo": "Los pazos de Ulloa",
+     "autor": "Emilia Pardo Bazán",
+     "resumen": "Un joven sacerdote llega a un caserío gallego donde mandan la violencia y el caciquismo.",
+     "epub": "https://www.gutenberg.org/cache/epub/18005/pg18005-images.epub",
+     "generos": [
+      "clasicos",
+      "novela"
+     ]
     },
     {
-      "titulo": "Novela para escuchar",
-      "libros": [
-        {
-          "id": "cien-anos",
-          "titulo": "Cien años de soledad",
-          "autor": "Gabriel García Márquez",
-          "resumen": "La saga de los Buendía en Macondo."
-        },
-        {
-          "id": "nombre-de-la-rosa",
-          "titulo": "El nombre de la rosa",
-          "autor": "Umberto Eco",
-          "resumen": "Un misterio en una abadía benedictina del siglo XIV."
-        },
-        {
-          "id": "sombra-del-viento",
-          "titulo": "La sombra del viento",
-          "autor": "Carlos Ruiz Zafón",
-          "resumen": "El Cementerio de los Libros Olvidados, en la Barcelona de posguerra."
-        }
-      ]
+     "id": "niebla",
+     "titulo": "Niebla",
+     "autor": "Miguel de Unamuno",
+     "resumen": "Un joven rico se enamora y se atreve a discutir con su propio autor.",
+     "epub": "https://www.gutenberg.org/cache/epub/49836/pg49836-images.epub",
+     "generos": [
+      "clasicos",
+      "novela"
+     ]
+    },
+    {
+     "id": "fuente-ovejuna",
+     "titulo": "Fuente Ovejuna",
+     "autor": "Lope de Vega",
+     "resumen": "Un pueblo entero se alza contra el comendador que lo oprime.",
+     "epub": "https://www.gutenberg.org/cache/epub/60198/pg60198-images.epub",
+     "generos": [
+      "clasicos",
+      "historica"
+     ]
+    },
+    {
+     "id": "en-las-orillas-del-sar",
+     "titulo": "En las orillas del Sar",
+     "autor": "Rosalía de Castro",
+     "resumen": "Poemas de la madurez de la gran poeta gallega: la nostalgia, la muerte y la tierra.",
+     "epub": "https://www.gutenberg.org/cache/epub/70984/pg70984-images.epub",
+     "generos": [
+      "clasicos"
+     ]
+    },
+    {
+     "id": "sonata-de-otono",
+     "titulo": "Sonata de otoño y Sonata de invierno",
+     "autor": "Ramón del Valle-Inclán",
+     "resumen": "Memorias amorosas del marqués de Bradomín, entre la elegancia y la decadencia.",
+     "epub": "https://www.gutenberg.org/cache/epub/46182/pg46182-images.epub",
+     "generos": [
+      "clasicos",
+      "romance"
+     ]
+    },
+    {
+     "id": "cuentos-amor-locura-muerte",
+     "titulo": "Cuentos de amor de locura y de muerte",
+     "autor": "Horacio Quiroga",
+     "resumen": "Relatos de la selva y de la ciudad donde el amor y el miedo acaban mal.",
+     "epub": "https://www.gutenberg.org/cache/epub/13507/pg13507-images.epub",
+     "generos": [
+      "clasicos",
+      "misterio"
+     ]
+    },
+    {
+     "id": "insolacion-y-morrina",
+     "titulo": "Insolación y Morriña",
+     "autor": "Emilia Pardo Bazán",
+     "resumen": "Dos historias de amor en la Galicia y el Madrid del siglo XIX.",
+     "epub": "https://www.gutenberg.org/cache/epub/52597/pg52597-images.epub",
+     "generos": [
+      "clasicos",
+      "romance"
+     ]
+    },
+    {
+     "id": "el-buscon",
+     "titulo": "El Buscón",
+     "autor": "Francisco de Quevedo",
+     "resumen": "Las trampas y desventuras de don Pablos, un pícaro que quiere ascender en la sociedad.",
+     "epub": "https://www.gutenberg.org/cache/epub/32315/pg32315-images.epub",
+     "generos": [
+      "clasicos",
+      "aventura"
+     ]
+    },
+    {
+     "id": "pepita-jimenez",
+     "titulo": "Pepita Jiménez",
+     "autor": "Juan Valera",
+     "resumen": "Un seminarista y una joven viuda en un pueblo andaluz, entre fe y deseo.",
+     "epub": "https://www.gutenberg.org/cache/epub/17223/pg17223-images.epub",
+     "generos": [
+      "clasicos",
+      "romance"
+     ]
+    },
+    {
+     "id": "martin-fierro",
+     "titulo": "El gaucho Martín Fierro",
+     "autor": "José Hernández",
+     "resumen": "Un gaucho perseguido por la ley cuenta su vida en la pampa.",
+     "epub": "https://www.gutenberg.org/cache/epub/14765/pg14765-images.epub",
+     "generos": [
+      "clasicos",
+      "aventura"
+     ]
+    },
+    {
+     "id": "tradiciones-peruanas",
+     "titulo": "Tradiciones peruanas",
+     "autor": "Ricardo Palma",
+     "resumen": "Breves relatos con humor sobre la historia y las leyendas del Perú.",
+     "epub": "https://www.gutenberg.org/cache/epub/21282/pg21282-images.epub",
+     "generos": [
+      "clasicos",
+      "historica"
+     ]
+    },
+    {
+     "id": "la-barraca",
+     "titulo": "La barraca",
+     "autor": "Vicente Blasco Ibáñez",
+     "resumen": "Una familia labradora lucha por quedarse con sus tierras en la huerta valenciana.",
+     "epub": "https://www.gutenberg.org/cache/epub/14944/pg14944-images.epub",
+     "generos": [
+      "clasicos",
+      "novela"
+     ]
+    },
+    {
+     "id": "facundo",
+     "titulo": "Facundo",
+     "autor": "Domingo Faustino Sarmiento",
+     "resumen": "Retrato de un caudillo argentino y ensayo sobre «civilización y barbarie».",
+     "epub": "https://www.gutenberg.org/cache/epub/33267/pg33267-images.epub",
+     "generos": [
+      "clasicos",
+      "ensayo",
+      "historica"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "titulo": "Recomendados",
+   "libros": [
+    {
+     "id": "dune",
+     "titulo": "Dune",
+     "autor": "Frank Herbert",
+     "resumen": "Un joven noble hereda un planeta desértico del que depende el futuro de un imperio.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "fundacion",
+     "titulo": "Fundación",
+     "autor": "Isaac Asimov",
+     "resumen": "Un matemático prevé la caída del imperio galáctico y crea un refugio para el saber.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "neuromante",
+     "titulo": "Neuromante",
+     "autor": "William Gibson",
+     "resumen": "Un hacker acabado recibe un último encargo en el ciberespacio.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "1984",
+     "titulo": "1984",
+     "autor": "George Orwell",
+     "resumen": "Un funcionario vive bajo un régimen que vigila a todos y reescribe la verdad.",
+     "generos": [
+      "ciencia-ficcion",
+      "novela"
+     ]
+    },
+    {
+     "id": "un-mundo-feliz",
+     "titulo": "Un mundo feliz",
+     "autor": "Aldous Huxley",
+     "resumen": "Una sociedad estable y satisfecha a cambio de su libertad, y quien no encaja en ella.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "fahrenheit-451",
+     "titulo": "Fahrenheit 451",
+     "autor": "Ray Bradbury",
+     "resumen": "Un bombero cuyo oficio es quemar libros empieza a dudar.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "tres-cuerpos",
+     "titulo": "El problema de los tres cuerpos",
+     "autor": "Liu Cixin",
+     "resumen": "El contacto con otra civilización pone a la humanidad contra las cuerdas.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "solaris",
+     "titulo": "Solaris",
+     "autor": "Stanisław Lem",
+     "resumen": "Unos científicos estudian un océano pensante que les devuelve sus propios recuerdos.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "mano-izquierda",
+     "titulo": "La mano izquierda de la oscuridad",
+     "autor": "Ursula K. Le Guin",
+     "resumen": "Un enviado llega a un mundo helado cuyos habitantes no tienen sexo fijo.",
+     "generos": [
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "senor-anillos",
+     "titulo": "El Señor de los Anillos",
+     "autor": "J. R. R. Tolkien",
+     "resumen": "Un grupo de aliados emprende el viaje para destruir un anillo.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ]
+    },
+    {
+     "id": "hobbit",
+     "titulo": "El hobbit",
+     "autor": "J. R. R. Tolkien",
+     "resumen": "Un hobbit casero se une a unos enanos para recuperar un tesoro que guarda un dragón.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ]
+    },
+    {
+     "id": "juego-de-tronos",
+     "titulo": "Juego de tronos",
+     "autor": "George R. R. Martin",
+     "resumen": "Casas rivales se disputan el trono mientras una amenaza crece al norte.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "nombre-del-viento",
+     "titulo": "El nombre del viento",
+     "autor": "Patrick Rothfuss",
+     "resumen": "Un posadero cuenta cómo pasó de huérfano a leyenda.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "imperio-final",
+     "titulo": "El imperio final",
+     "autor": "Brandon Sanderson",
+     "resumen": "Una joven ladrona descubre su poder en un imperio gobernado por un dios inmortal.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "piedra-filosofal",
+     "titulo": "Harry Potter y la piedra filosofal",
+     "autor": "J. K. Rowling",
+     "resumen": "Un niño descubre que es mago el día que cumple once años.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "narnia",
+     "titulo": "El león, la bruja y el armario",
+     "autor": "C. S. Lewis",
+     "resumen": "Cuatro hermanos cruzan un armario y llegan a un mundo de animales que hablan.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "terramar",
+     "titulo": "Un mago de Terramar",
+     "autor": "Ursula K. Le Guin",
+     "resumen": "Un joven aprende magia en un archipiélago y debe enfrentarse a su propia sombra.",
+     "generos": [
+      "fantasia"
+     ]
+    },
+    {
+     "id": "conde-de-montecristo",
+     "titulo": "El conde de Montecristo",
+     "autor": "Alexandre Dumas",
+     "resumen": "Un marinero encarcelado injustamente prepara su venganza.",
+     "generos": [
+      "aventura",
+      "historica"
+     ]
+    },
+    {
+     "id": "isla-del-tesoro",
+     "titulo": "La isla del tesoro",
+     "autor": "Robert Louis Stevenson",
+     "resumen": "Un grumete se une a una expedición en busca del tesoro de un pirata.",
+     "generos": [
+      "aventura"
+     ]
+    },
+    {
+     "id": "tres-mosqueteros",
+     "titulo": "Los tres mosqueteros",
+     "autor": "Alexandre Dumas",
+     "resumen": "Un joven gascón llega a París para ser mosquetero y se une a tres amigos inseparables.",
+     "generos": [
+      "aventura",
+      "historica"
+     ]
+    },
+    {
+     "id": "moby-dick",
+     "titulo": "Moby Dick",
+     "autor": "Herman Melville",
+     "resumen": "Un capitán persigue con obsesión a una ballena blanca.",
+     "generos": [
+      "aventura"
+     ]
+    },
+    {
+     "id": "shogun",
+     "titulo": "Shogun",
+     "autor": "James Clavell",
+     "resumen": "Un navegante inglés naufraga en el Japón feudal.",
+     "generos": [
+      "aventura",
+      "historica"
+     ]
+    },
+    {
+     "id": "minas-del-rey-salomon",
+     "titulo": "Las minas del rey Salomón",
+     "autor": "H. Rider Haggard",
+     "resumen": "Una expedición cruza África en busca de unas minas legendarias.",
+     "generos": [
+      "aventura"
+     ]
+    },
+    {
+     "id": "parque-jurasico",
+     "titulo": "Parque Jurásico",
+     "autor": "Michael Crichton",
+     "resumen": "Un parque de dinosaurios clonados se descontrola.",
+     "generos": [
+      "aventura",
+      "ciencia-ficcion"
+     ]
+    },
+    {
+     "id": "el-alquimista",
+     "titulo": "El alquimista",
+     "autor": "Paulo Coelho",
+     "resumen": "Un joven pastor viaja hasta Egipto siguiendo un sueño.",
+     "generos": [
+      "aventura",
+      "novela"
+     ]
+    },
+    {
+     "id": "nombre-de-la-rosa",
+     "titulo": "El nombre de la rosa",
+     "autor": "Umberto Eco",
+     "resumen": "Un fraile investiga unas muertes en una abadía benedictina del siglo XIV.",
+     "generos": [
+      "misterio",
+      "historica"
+     ]
+    },
+    {
+     "id": "diez-negritos",
+     "titulo": "Diez negritos",
+     "autor": "Agatha Christie",
+     "resumen": "Diez invitados aislados en una isla van muriendo uno a uno.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "orient-express",
+     "titulo": "Asesinato en el Orient Express",
+     "autor": "Agatha Christie",
+     "resumen": "Un crimen en un tren detenido por la nieve.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "silencio-corderos",
+     "titulo": "El silencio de los corderos",
+     "autor": "Thomas Harris",
+     "resumen": "Una joven agente pide ayuda a un asesino encarcelado para atrapar a otro.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "hombres-que-no-amaban",
+     "titulo": "Los hombres que no amaban a las mujeres",
+     "autor": "Stieg Larsson",
+     "resumen": "Un periodista y una hacker investigan una desaparición de hace cuarenta años.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "perro-baskerville",
+     "titulo": "El perro de los Baskerville",
+     "autor": "Arthur Conan Doyle",
+     "resumen": "Sherlock Holmes investiga la leyenda de un perro espectral.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "rebeca",
+     "titulo": "Rebeca",
+     "autor": "Daphne du Maurier",
+     "resumen": "Una recién casada vive a la sombra de la primera esposa de su marido.",
+     "generos": [
+      "misterio",
+      "romance"
+     ]
+    },
+    {
+     "id": "codigo-da-vinci",
+     "titulo": "El código Da Vinci",
+     "autor": "Dan Brown",
+     "resumen": "Un asesinato en el Louvre abre la pista de un secreto milenario.",
+     "generos": [
+      "misterio"
+     ]
+    },
+    {
+     "id": "orgullo-y-prejuicio",
+     "titulo": "Orgullo y prejuicio",
+     "autor": "Jane Austen",
+     "resumen": "Una joven de carácter fuerte y un orgulloso caballero se juzgan mal.",
+     "generos": [
+      "romance",
+      "novela"
+     ]
+    },
+    {
+     "id": "jane-eyre",
+     "titulo": "Jane Eyre",
+     "autor": "Charlotte Brontë",
+     "resumen": "Una institutriz se enamora de su patrón, que guarda un secreto.",
+     "generos": [
+      "romance"
+     ]
+    },
+    {
+     "id": "cumbres-borrascosas",
+     "titulo": "Cumbres borrascosas",
+     "autor": "Emily Brontë",
+     "resumen": "Una pasión destructiva entre dos jóvenes en los páramos de Yorkshire.",
+     "generos": [
+      "romance"
+     ]
+    },
+    {
+     "id": "amor-en-los-tiempos-del-colera",
+     "titulo": "El amor en los tiempos del cólera",
+     "autor": "Gabriel García Márquez",
+     "resumen": "Un hombre espera más de cincuenta años a la mujer que ama.",
+     "generos": [
+      "romance",
+      "novela"
+     ]
+    },
+    {
+     "id": "como-agua-para-chocolate",
+     "titulo": "Como agua para chocolate",
+     "autor": "Laura Esquivel",
+     "resumen": "Una joven expresa en la cocina el amor que le prohíben.",
+     "generos": [
+      "romance",
+      "novela"
+     ]
+    },
+    {
+     "id": "puentes-de-madison",
+     "titulo": "Los puentes de Madison",
+     "autor": "Robert James Waller",
+     "resumen": "Cuatro días de amor entre un fotógrafo y una ama de casa.",
+     "generos": [
+      "romance"
+     ]
+    },
+    {
+     "id": "bajo-la-misma-estrella",
+     "titulo": "Bajo la misma estrella",
+     "autor": "John Green",
+     "resumen": "Dos adolescentes con cáncer se enamoran.",
+     "generos": [
+      "romance"
+     ]
+    },
+    {
+     "id": "outlander",
+     "titulo": "Outlander",
+     "autor": "Diana Gabaldon",
+     "resumen": "Una enfermera de 1945 viaja a la Escocia del siglo XVIII.",
+     "generos": [
+      "romance",
+      "historica"
+     ]
+    },
+    {
+     "id": "pilares-de-la-tierra",
+     "titulo": "Los pilares de la Tierra",
+     "autor": "Ken Follett",
+     "resumen": "La construcción de una catedral en la Inglaterra del siglo XII.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "catedral-del-mar",
+     "titulo": "La catedral del mar",
+     "autor": "Ildefonso Falcones",
+     "resumen": "Un siervo llega a la Barcelona medieval y ayuda a levantar Santa María del Mar.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "yo-claudio",
+     "titulo": "Yo, Claudio",
+     "autor": "Robert Graves",
+     "resumen": "Las memorias del emperador Claudio, contadas por él mismo.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "memorias-de-adriano",
+     "titulo": "Memorias de Adriano",
+     "autor": "Marguerite Yourcenar",
+     "resumen": "Un emperador romano repasa su vida en una carta final.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "tiempo-entre-costuras",
+     "titulo": "El tiempo entre costuras",
+     "autor": "María Dueñas",
+     "resumen": "Una modista madrileña se ve envuelta en el espionaje en el Marruecos de los años cuarenta.",
+     "generos": [
+      "historica",
+      "novela"
+     ]
+    },
+    {
+     "id": "wolf-hall",
+     "titulo": "Wolf Hall",
+     "autor": "Hilary Mantel",
+     "resumen": "El ascenso de Thomas Cromwell en la corte de Enrique VIII.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "sinuhe-el-egipcio",
+     "titulo": "Sinuhé, el egipcio",
+     "autor": "Mika Waltari",
+     "resumen": "Un médico egipcio cuenta su vida en tiempos del faraón Akenatón.",
+     "generos": [
+      "historica"
+     ]
+    },
+    {
+     "id": "el-medico",
+     "titulo": "El médico",
+     "autor": "Noah Gordon",
+     "resumen": "Un huérfano inglés viaja a Persia para aprender medicina.",
+     "generos": [
+      "historica",
+      "aventura"
+     ]
+    },
+    {
+     "id": "cien-anos-de-soledad",
+     "titulo": "Cien años de soledad",
+     "autor": "Gabriel García Márquez",
+     "resumen": "La saga de los Buendía en Macondo.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "sombra-del-viento",
+     "titulo": "La sombra del viento",
+     "autor": "Carlos Ruiz Zafón",
+     "resumen": "El Cementerio de los Libros Olvidados, en la Barcelona de posguerra.",
+     "generos": [
+      "novela",
+      "misterio"
+     ]
+    },
+    {
+     "id": "casa-de-los-espiritus",
+     "titulo": "La casa de los espíritus",
+     "autor": "Isabel Allende",
+     "resumen": "Tres generaciones de mujeres de una familia chilena entre lo mágico y la historia.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "guardian-entre-el-centeno",
+     "titulo": "El guardián entre el centeno",
+     "autor": "J. D. Salinger",
+     "resumen": "Un adolescente vaga por Nueva York tras ser expulsado del colegio.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "la-carretera",
+     "titulo": "La carretera",
+     "autor": "Cormac McCarthy",
+     "resumen": "Un padre y su hijo cruzan un país arrasado.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "patria",
+     "titulo": "Patria",
+     "autor": "Fernando Aramburu",
+     "resumen": "Dos familias vascas marcadas por el terrorismo de ETA.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "el-extranjero",
+     "titulo": "El extranjero",
+     "autor": "Albert Camus",
+     "resumen": "Un hombre indiferente comete un crimen en Argel.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "la-plaza-del-diamante",
+     "titulo": "La plaza del Diamante",
+     "autor": "Mercè Rodoreda",
+     "resumen": "Una joven barcelonesa vive la República y la guerra.",
+     "generos": [
+      "novela"
+     ]
+    },
+    {
+     "id": "sapiens",
+     "titulo": "Sapiens",
+     "autor": "Yuval Noah Harari",
+     "resumen": "Breve historia de la humanidad, de los cazadores recolectores a la era digital.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "homo-deus",
+     "titulo": "Homo Deus",
+     "autor": "Yuval Noah Harari",
+     "resumen": "Una mirada al futuro: qué haremos con el poder que hemos ganado.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "pensar-rapido",
+     "titulo": "Pensar rápido, pensar despacio",
+     "autor": "Daniel Kahneman",
+     "resumen": "Los dos sistemas que gobiernan cómo decidimos.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "hombre-en-busca-de-sentido",
+     "titulo": "El hombre en busca de sentido",
+     "autor": "Viktor Frankl",
+     "resumen": "Testimonio y reflexión sobre vivir con propósito.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "breve-historia-del-tiempo",
+     "titulo": "Historia del tiempo",
+     "autor": "Stephen Hawking",
+     "resumen": "Del big bang a los agujeros negros, contado para quien no es físico.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "cosmos",
+     "titulo": "Cosmos",
+     "autor": "Carl Sagan",
+     "resumen": "Un viaje por el universo y por la historia de cómo lo hemos entendido.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "armas-germenes-y-acero",
+     "titulo": "Armas, gérmenes y acero",
+     "autor": "Jared Diamond",
+     "resumen": "Por qué unas sociedades dominaron a otras.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "gen-egoista",
+     "titulo": "El gen egoísta",
+     "autor": "Richard Dawkins",
+     "resumen": "La evolución vista desde los genes.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "breve-historia-de-casi-todo",
+     "titulo": "Una breve historia de casi todo",
+     "autor": "Bill Bryson",
+     "resumen": "La ciencia explicada con humor, del universo a la vida.",
+     "generos": [
+      "ensayo"
+     ]
+    },
+    {
+     "id": "meditaciones",
+     "titulo": "Meditaciones",
+     "autor": "Marco Aurelio",
+     "resumen": "Notas personales de un emperador estoico.",
+     "generos": [
+      "ensayo"
+     ]
+    }
+   ]
+  }
+ ]
 }
