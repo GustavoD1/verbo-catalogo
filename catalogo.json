@@ -185,7 +185,9 @@
      "generos": [
       "ciencia-ficcion"
      ],
-     "anio": 1965
+     "anio": 1965,
+     "saga": "Dune",
+     "orden": 1
     },
     {
      "id": "fundacion",
@@ -195,7 +197,9 @@
      "generos": [
       "ciencia-ficcion"
      ],
-     "anio": 1951
+     "anio": 1951,
+     "saga": "Fundación",
+     "orden": 1
     },
     {
      "id": "neuromante",
@@ -246,7 +250,9 @@
      "generos": [
       "ciencia-ficcion"
      ],
-     "anio": 2006
+     "anio": 2006,
+     "saga": "Recuerdo del pasado de la Tierra",
+     "orden": 1
     },
     {
      "id": "solaris",
@@ -298,7 +304,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 1996
+     "anio": 1996,
+     "saga": "Canción de hielo y fuego",
+     "orden": 1
     },
     {
      "id": "nombre-del-viento",
@@ -308,7 +316,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2007
+     "anio": 2007,
+     "saga": "La Crónica del Asesino de Reyes",
+     "orden": 1
     },
     {
      "id": "imperio-final",
@@ -318,7 +328,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2006
+     "anio": 2006,
+     "saga": "Nacidos de la bruma",
+     "orden": 1
     },
     {
      "id": "piedra-filosofal",
@@ -328,7 +340,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 1997
+     "anio": 1997,
+     "saga": "Harry Potter",
+     "orden": 1
     },
     {
      "id": "narnia",
@@ -401,7 +415,9 @@
       "aventura",
       "ciencia-ficcion"
      ],
-     "anio": 1990
+     "anio": 1990,
+     "saga": "Parque Jurásico",
+     "orden": 1
     },
     {
      "id": "el-alquimista",
@@ -463,7 +479,9 @@
      "generos": [
       "misterio"
      ],
-     "anio": 2005
+     "anio": 2005,
+     "saga": "Millennium",
+     "orden": 1
     },
     {
      "id": "perro-baskerville",
@@ -568,7 +586,9 @@
      "generos": [
       "historica"
      ],
-     "anio": 1989
+     "anio": 1989,
+     "saga": "Kingsbridge",
+     "orden": 1
     },
     {
      "id": "catedral-del-mar",
@@ -641,7 +661,9 @@
       "novela",
       "misterio"
      ],
-     "anio": 2001
+     "anio": 2001,
+     "saga": "El Cementerio de los Libros Olvidados",
+     "orden": 1
     },
     {
      "id": "casa-de-los-espiritus",
@@ -811,7 +833,9 @@
      "generos": [
       "romance"
      ],
-     "anio": 2017
+     "anio": 2017,
+     "saga": "Culpables",
+     "orden": 1
     },
     {
      "id": "a-traves-de-mi-ventana",
@@ -831,7 +855,9 @@
      "generos": [
       "romance"
      ],
-     "anio": 2016
+     "anio": 2016,
+     "saga": "Romper el círculo",
+     "orden": 1
     },
     {
      "id": "verity",
@@ -884,7 +910,9 @@
       "romance",
       "novela"
      ],
-     "anio": 2012
+     "anio": 2012,
+     "saga": "Antes de ti",
+     "orden": 1
     },
     {
      "id": "proyecto-hail-mary",
@@ -926,7 +954,9 @@
       "ciencia-ficcion",
       "aventura"
      ],
-     "anio": 2008
+     "anio": 2008,
+     "saga": "Los juegos del hambre",
+     "orden": 1
     },
     {
      "id": "materia-oscura",
@@ -958,7 +988,9 @@
       "fantasia",
       "romance"
      ],
-     "anio": 2023
+     "anio": 2023,
+     "saga": "Empíreo",
+     "orden": 1
     },
     {
      "id": "corte-rosas-espinas",
@@ -969,7 +1001,9 @@
       "fantasia",
       "romance"
      ],
-     "anio": 2015
+     "anio": 2015,
+     "saga": "Una corte de rosas y espinas",
+     "orden": 1
     },
     {
      "id": "sombra-y-hueso",
@@ -990,7 +1024,9 @@
       "fantasia",
       "aventura"
      ],
-     "anio": 2002
+     "anio": 2002,
+     "saga": "El Legado",
+     "orden": 1
     },
     {
      "id": "perdida",
@@ -1030,7 +1066,9 @@
      "generos": [
       "misterio"
      ],
-     "anio": 2018
+     "anio": 2018,
+     "saga": "Reina Roja",
+     "orden": 1
     },
     {
      "id": "club-crimen-jueves",
@@ -1183,7 +1221,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2010
+     "anio": 2010,
+     "saga": "El Archivo de las Tormentas",
+     "orden": 1
     },
     {
      "id": "palabras-radiantes",
@@ -1193,7 +1233,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2014
+     "anio": 2014,
+     "saga": "El Archivo de las Tormentas",
+     "orden": 2
     },
     {
      "id": "juramentada",
@@ -1203,7 +1245,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2017
+     "anio": 2017,
+     "saga": "El Archivo de las Tormentas",
+     "orden": 3
     },
     {
      "id": "el-ritmo-de-la-guerra",
@@ -1213,7 +1257,9 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2020
+     "anio": 2020,
+     "saga": "El Archivo de las Tormentas",
+     "orden": 4
     },
     {
      "id": "viento-y-verdad",
@@ -1223,7 +1269,771 @@
      "generos": [
       "fantasia"
      ],
-     "anio": 2024
+     "anio": 2024,
+     "saga": "El Archivo de las Tormentas",
+     "orden": 5
+    },
+    {
+     "id": "el-pozo-de-la-ascension",
+     "titulo": "El pozo de la ascensión",
+     "autor": "Brandon Sanderson",
+     "resumen": "Segunda parte de Nacidos de la bruma: la amenaza crece tras la caída del Lord Legislador.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2007,
+     "saga": "Nacidos de la bruma",
+     "orden": 2
+    },
+    {
+     "id": "el-heroe-de-las-eras",
+     "titulo": "El héroe de las eras",
+     "autor": "Brandon Sanderson",
+     "resumen": "Cierre de la trilogía de Nacidos de la bruma.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2008,
+     "saga": "Nacidos de la bruma",
+     "orden": 3
+    },
+    {
+     "id": "choque-de-reyes",
+     "titulo": "Choque de reyes",
+     "autor": "George R. R. Martin",
+     "resumen": "Continuación de Canción de hielo y fuego.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 1998,
+     "saga": "Canción de hielo y fuego",
+     "orden": 2
+    },
+    {
+     "id": "tormenta-de-espadas",
+     "titulo": "Tormenta de espadas",
+     "autor": "George R. R. Martin",
+     "resumen": "Continuación de Canción de hielo y fuego.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2000,
+     "saga": "Canción de hielo y fuego",
+     "orden": 3
+    },
+    {
+     "id": "festin-de-cuervos",
+     "titulo": "Festín de cuervos",
+     "autor": "George R. R. Martin",
+     "resumen": "Continuación de Canción de hielo y fuego.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2005,
+     "saga": "Canción de hielo y fuego",
+     "orden": 4
+    },
+    {
+     "id": "danza-de-dragones",
+     "titulo": "Danza de dragones",
+     "autor": "George R. R. Martin",
+     "resumen": "Continuación de Canción de hielo y fuego.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2011,
+     "saga": "Canción de hielo y fuego",
+     "orden": 5
+    },
+    {
+     "id": "harry-potter-y-la-camara-secreta",
+     "titulo": "Harry Potter y la cámara secreta",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 1998,
+     "saga": "Harry Potter",
+     "orden": 2
+    },
+    {
+     "id": "harry-potter-y-el-prisionero-de-azkaban",
+     "titulo": "Harry Potter y el prisionero de Azkaban",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 1999,
+     "saga": "Harry Potter",
+     "orden": 3
+    },
+    {
+     "id": "harry-potter-y-el-caliz-de-fuego",
+     "titulo": "Harry Potter y el cáliz de fuego",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2000,
+     "saga": "Harry Potter",
+     "orden": 4
+    },
+    {
+     "id": "harry-potter-y-la-orden-del-fenix",
+     "titulo": "Harry Potter y la Orden del Fénix",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2003,
+     "saga": "Harry Potter",
+     "orden": 5
+    },
+    {
+     "id": "harry-potter-y-el-misterio-del-principe",
+     "titulo": "Harry Potter y el misterio del príncipe",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2005,
+     "saga": "Harry Potter",
+     "orden": 6
+    },
+    {
+     "id": "harry-potter-y-las-reliquias-de-la-muerte",
+     "titulo": "Harry Potter y las Reliquias de la Muerte",
+     "autor": "J. K. Rowling",
+     "resumen": "Continuación de la saga de Harry Potter.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2007,
+     "saga": "Harry Potter",
+     "orden": 7
+    },
+    {
+     "id": "el-mesias-de-dune",
+     "titulo": "El mesías de Dune",
+     "autor": "Frank Herbert",
+     "resumen": "Paul Atreides gobierna un imperio que ya no puede controlar.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1969,
+     "saga": "Dune",
+     "orden": 2
+    },
+    {
+     "id": "hijos-de-dune",
+     "titulo": "Hijos de Dune",
+     "autor": "Frank Herbert",
+     "resumen": "Los hijos de Paul heredan un trono lleno de peligros.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1976,
+     "saga": "Dune",
+     "orden": 3
+    },
+    {
+     "id": "fundacion-e-imperio",
+     "titulo": "Fundación e Imperio",
+     "autor": "Isaac Asimov",
+     "resumen": "La Fundación se enfrenta por primera vez al Imperio.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1952,
+     "saga": "Fundación",
+     "orden": 2
+    },
+    {
+     "id": "segunda-fundacion",
+     "titulo": "Segunda Fundación",
+     "autor": "Isaac Asimov",
+     "resumen": "Cierre de la trilogía original de Fundación.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1953,
+     "saga": "Fundación",
+     "orden": 3
+    },
+    {
+     "id": "la-chica-que-sonaba-con-una-cerilla-y-un-bidon-de-gasolina",
+     "titulo": "La chica que soñaba con una cerilla y un bidón de gasolina",
+     "autor": "Stieg Larsson",
+     "resumen": "Lisbeth Salander, acusada de asesinato, necesita que Blomkvist la ayude.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2006,
+     "saga": "Millennium",
+     "orden": 2
+    },
+    {
+     "id": "la-reina-en-el-palacio-de-las-corrientes-de-aire",
+     "titulo": "La reina en el palacio de las corrientes de aire",
+     "autor": "Stieg Larsson",
+     "resumen": "Cierre de la trilogía Millennium.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2007,
+     "saga": "Millennium",
+     "orden": 3
+    },
+    {
+     "id": "en-llamas",
+     "titulo": "En llamas",
+     "autor": "Suzanne Collins",
+     "resumen": "Katniss vuelve a una arena aún más peligrosa.",
+     "generos": [
+      "ciencia-ficcion",
+      "aventura"
+     ],
+     "anio": 2009,
+     "saga": "Los juegos del hambre",
+     "orden": 2
+    },
+    {
+     "id": "sinsajo",
+     "titulo": "Sinsajo",
+     "autor": "Suzanne Collins",
+     "resumen": "La rebelión estalla y Katniss es su símbolo.",
+     "generos": [
+      "ciencia-ficcion",
+      "aventura"
+     ],
+     "anio": 2010,
+     "saga": "Los juegos del hambre",
+     "orden": 3
+    },
+    {
+     "id": "una-corte-de-niebla-y-furia",
+     "titulo": "Una corte de niebla y furia",
+     "autor": "Sarah J. Maas",
+     "resumen": "Continuación de Una corte de rosas y espinas.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2016,
+     "saga": "Una corte de rosas y espinas",
+     "orden": 2
+    },
+    {
+     "id": "una-corte-de-alas-y-ruina",
+     "titulo": "Una corte de alas y ruina",
+     "autor": "Sarah J. Maas",
+     "resumen": "Continuación de Una corte de rosas y espinas.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2017,
+     "saga": "Una corte de rosas y espinas",
+     "orden": 3
+    },
+    {
+     "id": "una-corte-de-hielo-y-estrellas",
+     "titulo": "Una corte de hielo y estrellas",
+     "autor": "Sarah J. Maas",
+     "resumen": "Continuación de Una corte de rosas y espinas.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2018,
+     "saga": "Una corte de rosas y espinas",
+     "orden": 4
+    },
+    {
+     "id": "una-corte-de-llamas-plateadas",
+     "titulo": "Una corte de llamas plateadas",
+     "autor": "Sarah J. Maas",
+     "resumen": "Continuación de Una corte de rosas y espinas.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2021,
+     "saga": "Una corte de rosas y espinas",
+     "orden": 5
+    },
+    {
+     "id": "el-temor-de-un-hombre-sabio",
+     "titulo": "El temor de un hombre sabio",
+     "autor": "Patrick Rothfuss",
+     "resumen": "Kvothe sigue contando su historia.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2011,
+     "saga": "La Crónica del Asesino de Reyes",
+     "orden": 2
+    },
+    {
+     "id": "un-mundo-sin-fin",
+     "titulo": "Un mundo sin fin",
+     "autor": "Ken Follett",
+     "resumen": "Dos siglos después, Kingsbridge vive una nueva época de ambición y peste.",
+     "generos": [
+      "historica"
+     ],
+     "anio": 2007,
+     "saga": "Kingsbridge",
+     "orden": 2
+    },
+    {
+     "id": "la-columna-de-fuego",
+     "titulo": "La columna de fuego",
+     "autor": "Ken Follett",
+     "resumen": "Las guerras de religión del siglo XVI en Kingsbridge.",
+     "generos": [
+      "historica"
+     ],
+     "anio": 2017,
+     "saga": "Kingsbridge",
+     "orden": 3
+    },
+    {
+     "id": "despues-de-ti",
+     "titulo": "Después de ti",
+     "autor": "Jojo Moyes",
+     "resumen": "Louisa intenta rehacer su vida tras la pérdida.",
+     "generos": [
+      "romance",
+      "novela"
+     ],
+     "anio": 2015,
+     "saga": "Antes de ti",
+     "orden": 2
+    },
+    {
+     "id": "sigo-siendo-yo",
+     "titulo": "Sigo siendo yo",
+     "autor": "Jojo Moyes",
+     "resumen": "Louisa se muda a Nueva York y su vida vuelve a cambiar.",
+     "generos": [
+      "romance",
+      "novela"
+     ],
+     "anio": 2018,
+     "saga": "Antes de ti",
+     "orden": 3
+    },
+    {
+     "id": "culpa-tuya",
+     "titulo": "Culpa tuya",
+     "autor": "Mercedes Ron",
+     "resumen": "Segunda parte de Culpables.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2018,
+     "saga": "Culpables",
+     "orden": 2
+    },
+    {
+     "id": "culpa-nuestra",
+     "titulo": "Culpa nuestra",
+     "autor": "Mercedes Ron",
+     "resumen": "Cierre de la trilogía Culpables.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2019,
+     "saga": "Culpables",
+     "orden": 3
+    },
+    {
+     "id": "loba-negra",
+     "titulo": "Loba Negra",
+     "autor": "Juan Gómez-Jurado",
+     "resumen": "Antonia Scott vuelve con un nuevo caso.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2019,
+     "saga": "Reina Roja",
+     "orden": 2
+    },
+    {
+     "id": "rey-blanco",
+     "titulo": "Rey Blanco",
+     "autor": "Juan Gómez-Jurado",
+     "resumen": "Cierre de la trilogía de Reina Roja.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2020,
+     "saga": "Reina Roja",
+     "orden": 3
+    },
+    {
+     "id": "alas-de-hierro",
+     "titulo": "Alas de hierro",
+     "autor": "Rebecca Yarros",
+     "resumen": "Segunda parte de Empíreo.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2024,
+     "saga": "Empíreo",
+     "orden": 2
+    },
+    {
+     "id": "eldest",
+     "titulo": "Eldest",
+     "autor": "Christopher Paolini",
+     "resumen": "Continuación de Eragon.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ],
+     "anio": 2005,
+     "saga": "El Legado",
+     "orden": 2
+    },
+    {
+     "id": "brisingr",
+     "titulo": "Brisingr",
+     "autor": "Christopher Paolini",
+     "resumen": "Continuación de Eragon.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ],
+     "anio": 2008,
+     "saga": "El Legado",
+     "orden": 3
+    },
+    {
+     "id": "legado",
+     "titulo": "Legado",
+     "autor": "Christopher Paolini",
+     "resumen": "Continuación de Eragon.",
+     "generos": [
+      "fantasia",
+      "aventura"
+     ],
+     "anio": 2011,
+     "saga": "El Legado",
+     "orden": 4
+    },
+    {
+     "id": "volver-a-empezar",
+     "titulo": "Volver a empezar",
+     "autor": "Colleen Hoover",
+     "resumen": "Continuación de Romper el círculo.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2022,
+     "saga": "Romper el círculo",
+     "orden": 2
+    },
+    {
+     "id": "el-mundo-perdido",
+     "titulo": "El mundo perdido",
+     "autor": "Michael Crichton",
+     "resumen": "Una nueva expedición vuelve a la isla de los dinosaurios.",
+     "generos": [
+      "aventura",
+      "ciencia-ficcion"
+     ],
+     "anio": 1995,
+     "saga": "Parque Jurásico",
+     "orden": 2
+    },
+    {
+     "id": "el-juego-del-angel",
+     "titulo": "El juego del ángel",
+     "autor": "Carlos Ruiz Zafón",
+     "resumen": "Continuación del Cementerio de los Libros Olvidados.",
+     "generos": [
+      "novela",
+      "misterio"
+     ],
+     "anio": 2008,
+     "saga": "El Cementerio de los Libros Olvidados",
+     "orden": 2
+    },
+    {
+     "id": "el-prisionero-del-cielo",
+     "titulo": "El prisionero del cielo",
+     "autor": "Carlos Ruiz Zafón",
+     "resumen": "Continuación del Cementerio de los Libros Olvidados.",
+     "generos": [
+      "novela",
+      "misterio"
+     ],
+     "anio": 2011,
+     "saga": "El Cementerio de los Libros Olvidados",
+     "orden": 3
+    },
+    {
+     "id": "el-laberinto-de-los-espiritus",
+     "titulo": "El laberinto de los espíritus",
+     "autor": "Carlos Ruiz Zafón",
+     "resumen": "Continuación del Cementerio de los Libros Olvidados.",
+     "generos": [
+      "novela",
+      "misterio"
+     ],
+     "anio": 2016,
+     "saga": "El Cementerio de los Libros Olvidados",
+     "orden": 4
+    },
+    {
+     "id": "el-bosque-oscuro",
+     "titulo": "El bosque oscuro",
+     "autor": "Liu Cixin",
+     "resumen": "Segunda parte de la trilogía de los tres cuerpos.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 2008,
+     "saga": "Recuerdo del pasado de la Tierra",
+     "orden": 2
+    },
+    {
+     "id": "el-fin-de-la-muerte",
+     "titulo": "El fin de la muerte",
+     "autor": "Liu Cixin",
+     "resumen": "Cierre de la trilogía de los tres cuerpos.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 2010,
+     "saga": "Recuerdo del pasado de la Tierra",
+     "orden": 3
+    },
+    {
+     "id": "el-silencio-de-la-ciudad-blanca",
+     "titulo": "El silencio de la ciudad blanca",
+     "autor": "Eva García Sáenz de Urturi",
+     "resumen": "Una serie de crímenes rituales sacude Vitoria.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2016
+    },
+    {
+     "id": "la-novia-gitana",
+     "titulo": "La novia gitana",
+     "autor": "Carmen Mola",
+     "resumen": "Una inspectora investiga el asesinato de una joven en Madrid.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "el-inocente",
+     "titulo": "El inocente",
+     "autor": "Harlan Coben",
+     "resumen": "Un joven sale de la cárcel y su pasado vuelve a atraparlo.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2005
+    },
+    {
+     "id": "la-chica-de-nieve",
+     "titulo": "La chica de nieve",
+     "autor": "Javier Castillo",
+     "resumen": "Una desaparición en Nueva York sigue sin respuesta quince años después.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2021
+    },
+    {
+     "id": "el-dia-que-se-perdio-la-cordura",
+     "titulo": "El día que se perdió la cordura",
+     "autor": "Javier Castillo",
+     "resumen": "Un asesino deja un dedo en una caja de zapatos cada año.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "angeles-y-demonios",
+     "titulo": "Ángeles y demonios",
+     "autor": "Dan Brown",
+     "resumen": "Langdon corre contra el reloj en Roma para evitar un atentado.",
+     "generos": [
+      "misterio"
+     ],
+     "anio": 2000
+    },
+    {
+     "id": "el-duque-y-yo",
+     "titulo": "El duque y yo",
+     "autor": "Julia Quinn",
+     "resumen": "Un duque y la hermana de su amigo fingen un compromiso.",
+     "generos": [
+      "romance",
+      "historica"
+     ],
+     "anio": 2000
+    },
+    {
+     "id": "posdata-te-quiero",
+     "titulo": "Posdata: Te quiero",
+     "autor": "Cecelia Ahern",
+     "resumen": "Una viuda recibe cartas que su marido dejó escritas antes de morir.",
+     "generos": [
+      "romance"
+     ],
+     "anio": 2004
+    },
+    {
+     "id": "la-biblioteca-de-la-medianoche",
+     "titulo": "La biblioteca de la medianoche",
+     "autor": "Matt Haig",
+     "resumen": "Una mujer encuentra una biblioteca con todas las vidas que podría haber vivido.",
+     "generos": [
+      "novela",
+      "fantasia"
+     ],
+     "anio": 2020
+    },
+    {
+     "id": "el-infinito-en-un-junco",
+     "titulo": "El infinito en un junco",
+     "autor": "Irene Vallejo",
+     "resumen": "La historia de los libros en el mundo antiguo.",
+     "generos": [
+      "ensayo",
+      "historica"
+     ],
+     "anio": 2019
+    },
+    {
+     "id": "tokio-blues",
+     "titulo": "Tokio blues",
+     "autor": "Haruki Murakami",
+     "resumen": "Un hombre recuerda su juventud y dos mujeres que lo marcaron.",
+     "generos": [
+      "novela",
+      "romance"
+     ],
+     "anio": 1987
+    },
+    {
+     "id": "kafka-en-la-orilla",
+     "titulo": "Kafka en la orilla",
+     "autor": "Haruki Murakami",
+     "resumen": "Un adolescente huye de casa mientras un anciano habla con los gatos.",
+     "generos": [
+      "novela",
+      "fantasia"
+     ],
+     "anio": 2002
+    },
+    {
+     "id": "cometas-en-el-cielo",
+     "titulo": "Cometas en el cielo",
+     "autor": "Khaled Hosseini",
+     "resumen": "Una amistad rota en Kabul y la deuda con ella.",
+     "generos": [
+      "novela",
+      "historica"
+     ],
+     "anio": 2003
+    },
+    {
+     "id": "hamnet",
+     "titulo": "Hamnet",
+     "autor": "Maggie O'Farrell",
+     "resumen": "La familia de Shakespeare ante la muerte de su hijo.",
+     "generos": [
+      "historica",
+      "novela"
+     ],
+     "anio": 2020
+    },
+    {
+     "id": "la-rueda-del-tiempo-el-ojo-del-mundo",
+     "titulo": "La rueda del tiempo: El ojo del mundo",
+     "autor": "Robert Jordan",
+     "resumen": "Tres jóvenes de una aldea salen de casa perseguidos por fuerzas oscuras.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 1990
+    },
+    {
+     "id": "trono-de-cristal",
+     "titulo": "Trono de cristal",
+     "autor": "Sarah J. Maas",
+     "resumen": "Una asesina es liberada para competir por ser la campeona del rey.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2012
+    },
+    {
+     "id": "el-principe-cruel",
+     "titulo": "El príncipe cruel",
+     "autor": "Holly Black",
+     "resumen": "Una humana crece entre las hadas y quiere un lugar en su corte.",
+     "generos": [
+      "fantasia",
+      "romance"
+     ],
+     "anio": 2018
+    },
+    {
+     "id": "el-juego-de-ender",
+     "titulo": "El juego de Ender",
+     "autor": "Orson Scott Card",
+     "resumen": "Un niño genio es entrenado para una guerra espacial.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1985
+    },
+    {
+     "id": "hyperion",
+     "titulo": "Hyperion",
+     "autor": "Dan Simmons",
+     "resumen": "Siete peregrinos cuentan su historia antes de ir a ver al Alcaudón.",
+     "generos": [
+      "ciencia-ficcion"
+     ],
+     "anio": 1989
+    },
+    {
+     "id": "mindset",
+     "titulo": "Mindset",
+     "autor": "Carol Dweck",
+     "resumen": "Cómo creer que se puede mejorar cambia lo que logramos.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 2006
+    },
+    {
+     "id": "los-7-habitos-de-la-gente-altamente-efectiva",
+     "titulo": "Los 7 hábitos de la gente altamente efectiva",
+     "autor": "Stephen R. Covey",
+     "resumen": "Principios para ser más eficaz en la vida y el trabajo.",
+     "generos": [
+      "ensayo"
+     ],
+     "anio": 1989
     }
    ]
   }
