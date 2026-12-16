@@ -1174,6 +1174,56 @@
       "ensayo"
      ],
      "anio": 2024
+    },
+    {
+     "id": "el-camino-de-los-reyes",
+     "titulo": "El camino de los reyes",
+     "autor": "Brandon Sanderson",
+     "resumen": "Un esclavo, una joven erudita y un príncipe guerrero en un mundo azotado por tormentas.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2010
+    },
+    {
+     "id": "palabras-radiantes",
+     "titulo": "Palabras radiantes",
+     "autor": "Brandon Sanderson",
+     "resumen": "Segunda parte del Archivo de las Tormentas: la guerra por las Llanuras Quebradas se complica.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2014
+    },
+    {
+     "id": "juramentada",
+     "titulo": "Juramentada",
+     "autor": "Brandon Sanderson",
+     "resumen": "Tercera parte del Archivo de las Tormentas, con el regreso de los Portadores del Vacío.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2017
+    },
+    {
+     "id": "el-ritmo-de-la-guerra",
+     "titulo": "El ritmo de la guerra",
+     "autor": "Brandon Sanderson",
+     "resumen": "Cuarta parte del Archivo de las Tormentas: la guerra contra el enemigo toma un giro inesperado.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2020
+    },
+    {
+     "id": "viento-y-verdad",
+     "titulo": "Viento y verdad",
+     "autor": "Brandon Sanderson",
+     "resumen": "Quinta parte del Archivo de las Tormentas y cierre de su primer arco.",
+     "generos": [
+      "fantasia"
+     ],
+     "anio": 2024
     }
    ]
   }
