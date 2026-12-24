@@ -41,18 +41,6 @@
      "anio": 1914
     },
     {
-     "id": "fuente-ovejuna",
-     "titulo": "Fuente Ovejuna",
-     "autor": "Lope de Vega",
-     "resumen": "Un pueblo entero se alza contra el comendador que lo oprime.",
-     "epub": "https://www.gutenberg.org/cache/epub/60198/pg60198-images.epub",
-     "generos": [
-      "clasicos",
-      "historica"
-     ],
-     "anio": 1619
-    },
-    {
      "id": "en-las-orillas-del-sar",
      "titulo": "En las orillas del Sar",
      "autor": "Rosalía de Castro",
@@ -158,19 +146,6 @@
       "novela"
      ],
      "anio": 1898
-    },
-    {
-     "id": "facundo",
-     "titulo": "Facundo",
-     "autor": "Domingo Faustino Sarmiento",
-     "resumen": "Retrato de un caudillo argentino y ensayo sobre «civilización y barbarie».",
-     "epub": "https://www.gutenberg.org/cache/epub/33267/pg33267-images.epub",
-     "generos": [
-      "clasicos",
-      "ensayo",
-      "historica"
-     ],
-     "anio": 1845
     }
    ]
   },
@@ -731,6 +706,7 @@
      "autor": "Yuval Noah Harari",
      "resumen": "Breve historia de la humanidad, de los cazadores recolectores a la era digital.",
      "generos": [
+      "historia",
       "ensayo"
      ],
      "anio": 2011
@@ -741,7 +717,8 @@
      "autor": "Yuval Noah Harari",
      "resumen": "Una mirada al futuro: qué haremos con el poder que hemos ganado.",
      "generos": [
-      "ensayo"
+      "ensayo",
+      "ciencia"
      ],
      "anio": 2015
     },
@@ -751,6 +728,7 @@
      "autor": "Daniel Kahneman",
      "resumen": "Los dos sistemas que gobiernan cómo decidimos.",
      "generos": [
+      "salud",
       "ensayo"
      ],
      "anio": 2011
@@ -761,6 +739,7 @@
      "autor": "Viktor Frankl",
      "resumen": "Testimonio y reflexión sobre vivir con propósito.",
      "generos": [
+      "salud",
       "ensayo"
      ],
      "anio": 1946
@@ -771,7 +750,7 @@
      "autor": "Stephen Hawking",
      "resumen": "Del big bang a los agujeros negros, contado para quien no es físico.",
      "generos": [
-      "ensayo"
+      "ciencia"
      ],
      "anio": 1988
     },
@@ -781,7 +760,7 @@
      "autor": "Carl Sagan",
      "resumen": "Un viaje por el universo y por la historia de cómo lo hemos entendido.",
      "generos": [
-      "ensayo"
+      "ciencia"
      ],
      "anio": 1980
     },
@@ -791,7 +770,8 @@
      "autor": "Jared Diamond",
      "resumen": "Por qué unas sociedades dominaron a otras.",
      "generos": [
-      "ensayo"
+      "historia",
+      "ciencia"
      ],
      "anio": 1997
     },
@@ -801,7 +781,7 @@
      "autor": "Richard Dawkins",
      "resumen": "La evolución vista desde los genes.",
      "generos": [
-      "ensayo"
+      "ciencia"
      ],
      "anio": 1976
     },
@@ -811,7 +791,7 @@
      "autor": "Bill Bryson",
      "resumen": "La ciencia explicada con humor, del universo a la vida.",
      "generos": [
-      "ensayo"
+      "ciencia"
      ],
      "anio": 2003
     },
@@ -1149,7 +1129,7 @@
      "autor": "James Clear",
      "resumen": "Cómo cambios pequeños llevan a resultados grandes.",
      "generos": [
-      "ensayo"
+      "salud"
      ],
      "anio": 2018
     },
@@ -1159,7 +1139,7 @@
      "autor": "Miguel Ruiz",
      "resumen": "Una guía breve de sabiduría tolteca para vivir con libertad.",
      "generos": [
-      "ensayo"
+      "salud"
      ],
      "anio": 1997
     },
@@ -1169,7 +1149,7 @@
      "autor": "Héctor García y Francesc Miralles",
      "resumen": "Los secretos de los japoneses para una vida larga y feliz.",
      "generos": [
-      "ensayo"
+      "salud"
      ],
      "anio": 2016
     },
@@ -1179,7 +1159,7 @@
      "autor": "Robert T. Kiyosaki",
      "resumen": "Lo que los ricos enseñan a sus hijos sobre dinero.",
      "generos": [
-      "ensayo"
+      "negocios"
      ],
      "anio": 1997
     },
@@ -1189,7 +1169,7 @@
      "autor": "Eckhart Tolle",
      "resumen": "Una guía para vivir el presente.",
      "generos": [
-      "ensayo"
+      "salud"
      ],
      "anio": 1997
     },
@@ -1915,8 +1895,8 @@
      "autor": "Irene Vallejo",
      "resumen": "La historia de los libros en el mundo antiguo.",
      "generos": [
-      "ensayo",
-      "historica"
+      "historia",
+      "ensayo"
      ],
      "anio": 2019
     },
@@ -2021,7 +2001,7 @@
      "autor": "Carol Dweck",
      "resumen": "Cómo creer que se puede mejorar cambia lo que logramos.",
      "generos": [
-      "ensayo"
+      "salud"
      ],
      "anio": 2006
     },
@@ -2031,7 +2011,8 @@
      "autor": "Stephen R. Covey",
      "resumen": "Principios para ser más eficaz en la vida y el trabajo.",
      "generos": [
-      "ensayo"
+      "salud",
+      "negocios"
      ],
      "anio": 1989
     }

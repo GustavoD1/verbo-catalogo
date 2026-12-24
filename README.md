@@ -24,7 +24,7 @@ La app lleva dentro una copia del catálogo para cuando no hay conexión (`catal
 
 - `epub` presente → libro **gratuito**: la app ofrece «Descargar y añadir».
 - Sin `epub` → **recomendación**: la app ofrece «Buscar en librerías» (usa `enlace` si lo hay; si no, una búsqueda en todostuslibros.com). La app no vende nada.
-- `generos` (opcional): ids de género (`ciencia-ficcion`, `fantasia`, `aventura`, `misterio`, `romance`, `historica`, `novela`, `ensayo`, `clasicos`). La app recomienda según ellos; los ids desconocidos se ignoran. El filtrado se hace en el iPhone: nada de lo que lees sale de él.
+- `generos` (opcional): ids de género (`ciencia-ficcion`, `fantasia`, `aventura`, `misterio`, `romance`, `historica`, `novela`, `salud`, `biografias`, `historia`, `ciencia`, `negocios`, `ensayo`, `clasicos`). La app recomienda según ellos; los ids desconocidos se ignoran. El filtrado se hace en el iPhone: nada de lo que lees sale de él.
 - `anio` (opcional): año de la primera edición; la app no recomienda un libro anterior al que ya tienes del mismo autor, y en cada género ordena de más nuevo a más antiguo. Los géneros (salvo `clasicos`) solo enseñan libros sin `epub`: los gratuitos antiguos viven en «Gratis para escuchar».
 - `saga` y `orden` (opcionales): nombre de la saga y puesto en ella. Si tienes el libro n de una saga, «Para ti» ofrece el n+1 antes que nada.
 - `portada` (opcional): URL https de una carátula. Sin ella, la app dibuja una tipográfica.
